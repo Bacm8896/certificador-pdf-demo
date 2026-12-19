@@ -1,0 +1,21 @@
+# Configuración endurecida: solo localhost, sin telemetría, sin vigilancia de archivos.
+[server]
+address = "127.0.0.1"
+port = 8765
+headless = true
+fileWatcherType = "none"
+runOnSave = false
+maxUploadSize = 1000         # MB por archivo (un ZIP con todo el lote)
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+serverPort = 8765
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0A2140"

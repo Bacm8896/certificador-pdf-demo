@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Guía de uso · Certificador PDF</title>
+<style>
+body{font:16px/1.55 "Segoe UI",Arial,sans-serif;color:#1d2530;max-width:820px;margin:0 auto;padding:32px 24px}
+h1,h2{color:#0A2140;line-height:1.25}h1{margin-bottom:4px}
+h2{margin-top:34px;border-bottom:2px solid #0A2140;padding-bottom:4px}
+li{margin:6px 0}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #c5ccd6;padding:8px 10px;text-align:left;vertical-align:top}th{background:#eaeef4}
+.aviso{border:1px solid #d9a400;background:#fff8e1;padding:10px 14px;border-radius:6px}
+@media print{body{max-width:none;padding:0;font-size:11pt}h2{break-after:avoid}tr,li{break-inside:avoid}}
+</style></head><body>
+<h1>Guía de uso del Certificador PDF</h1>
+<p>Estampa en lote los sellos «Fiel Copia del Original» y «Compulsa» en documentos PDF y, si lo desea,
+los firma electrónicamente. Funciona sin Internet: los documentos no salen de su computadora.</p>
+
+<h2>1. Instalar</h2>
+<p>Necesita Windows 10 u 11 de 64 bits. No hacen falta Internet ni permisos de administrador.</p>
+<ol>
+<li>Copie <b>Instalar_Certificador_PDF</b> a la computadora y ábralo con doble clic.</li>
+<li>Si Windows muestra «Windows protegió su PC», compruebe que recibió el archivo de una persona de
+confianza y pulse <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. El aviso aparece porque
+el instalador no tiene firma digital de editor. Si el equipo no lo permite, pida ayuda a Tecnología.</li>
+<li>Pulse <b>Aceptar</b> y espere unos minutos. Al terminar puede abrir la aplicación.</li>
+</ol>
+<p>Se instala solo para el usuario de Windows que lo ejecuta.</p>
+
+<h2>2. Abrir y cerrar</h2>
+<ul>
+<li>Doble clic en <b>Certificador PDF</b>, en el escritorio o en el menú Inicio. Se abre una ventana negra
+y, poco después, la aplicación en su navegador.</li>
+<li>Si cerró la pestaña del navegador, vuelva a abrir el acceso directo.</li>
+<li>Para terminar, descargue su lote y cierre la ventana negra.</li>
+</ul>
+<p class="aviso"><b>No cierre la ventana negra ni actualice la página mientras trabaja.</b> Los documentos están
+solo en la memoria: lo que no haya descargado se pierde.</p>
+
+<h2>3. Certificar un lote</h2>
+<ol>
+<li>En la barra lateral, revise la <b>Fecha de certificación</b> (el sello toma de ahí el día, el mes y el año) y elija el <b>Tipo de certificación del lote</b>:
+<ul><li><b>Fiel Copia del Original:</b> documentos generados por la institución.</li>
+<li><b>Compulsa:</b> documentos recibidos de ciudadanos, empresas u otras entidades.</li></ul></li>
+<li>Cargue uno o varios PDF, <b>o un solo ZIP</b> con carpetas. No mezcle PDF sueltos con un ZIP.</li>
+<li>Si algún archivo lleva otro tipo de sello, cámbielo en la columna <b>Tipo</b> de la tabla. La sugerencia
+es solo orientativa.</li>
+<li>Pulse <b>Certificar documentos</b>.</li>
+</ol>
+
+<h2>4. Revisar cada documento</h2>
+<p>La revisión es obligatoria: sin ella no se puede firmar ni descargar.</p>
+<ol>
+<li>Escriba su nombre en <b>Revisado por</b>. Quedará en el informe.</li>
+<li>Compruebe el tipo de sello, su ubicación y el número de fojas. Con <b>Ver el documento completo</b>
+puede recorrer todas las páginas.</li>
+<li>Si está bien, pulse <b>Aprobar este documento</b>.</li>
+<li>Si no debe certificarse, escriba el motivo y pulse <b>No certificar este documento</b>. Irá sin sello,
+con el nombre <code>NO_CERTIFICADO_…</code>.</li>
+</ol>
+<table><tr><th>Si necesita…</th><th>Use…</th></tr>
+<tr><td>Mover el sello</td><td><b>Posición desde la izquierda</b> y <b>Posición desde arriba</b></td></tr>
+<tr><td>Cambiarlo de página</td><td><b>Página del sello</b></td></tr>
+<tr><td>Agrandarlo o achicarlo</td><td><b>Ancho del sello en este archivo</b></td></tr>
+<tr><td>Eliminar un reverso en blanco al final</td><td><b>Quitar la última foja (está en blanco)</b></td></tr>
+<tr><td>Corregir el número de fojas</td><td><b>Número de fojas del sello</b></td></tr>
+<tr><td>Deshacer la posición manual</td><td><b>Volver a la ubicación automática</b></td></tr></table>
+<p>Los cambios se aplican al instante. Si ajusta un documento ya aprobado, tendrá que aprobarlo otra vez.</p>
+<p class="aviso">Cambiar la fecha o la ubicación del sello en la barra lateral, o pulsar otra vez
+<b>Certificar documentos</b>, descarta los ajustes y las aprobaciones de todo el lote.</p>
+
+<h2>5. Firmar electrónicamente (opcional)</h2>
+<ol>
+<li>En la barra lateral, <b>Firma electrónica</b>, cargue su archivo <code>.p12</code> o <code>.pfx</code>,
+escriba la clave y pulse <b>Cargar firma</b>.</li>
+<li>Con todo revisado, pulse <b>Firmar los N documentos</b>. La firma queda en el espacio del sello.</li>
+<li>Abra uno de los documentos firmados en FirmaEC para comprobar que la firma sale válida.</li>
+</ol>
+<p>Cada persona usa su propia firma. La aplicación no la guarda: hay que cargarla cada vez que se abre.</p>
+
+<h2>6. Descargar</h2>
+<p>Pulse <b>Descargar</b>. Recibirá un ZIP con los documentos y el <b>informe de certificación en Excel</b>.
+Si cargó un ZIP, se conservan sus carpetas y nombres, y los archivos que no son PDF van sin cambios.
+Después pulse <b>Nuevo lote</b> para empezar otro.</p>
+
+<h2>7. Problemas frecuentes</h2>
+<table><tr><th>Qué ocurre</th><th>Qué hacer</th></tr>
+<tr><td>El navegador dice que no se puede conectar</td><td>La ventana negra se cerró. Abra otra vez el acceso directo.</td></tr>
+<tr><td>El botón de firmar o descargar está desactivado</td><td>Falta aprobar algún documento (⏳) o escribir el nombre en «Revisado por».</td></tr>
+<tr><td>Un documento sale «Rechazado»</td><td>El PDF está dañado, tiene contraseña o no tiene páginas. Consiga otra copia o márquelo como no certificado.</td></tr>
+<tr><td>El sello salió en una hoja agregada</td><td>No había espacio libre. Cambie la página del sello o reduzca su ancho.</td></tr>
+<tr><td>El sello sale con otro año</td><td>El año sale de la «Fecha de certificación». Revísela en la barra lateral.</td></tr></table>
+
+<h2>8. Actualizar o desinstalar</h2>
+<ul><li><b>Actualizar:</b> cierre la aplicación y ejecute el instalador nuevo; reemplaza la versión anterior.</li>
+<li><b>Desinstalar:</b> Configuración de Windows → Aplicaciones → Certificador PDF → Desinstalar.</li></ul>
+<p class="aviso">El instalador contiene los sellos institucionales. Entréguelo solo a personas autorizadas y no lo
+publique en Internet.</p>
+<p><small>Desarrollado por Byron Andrés Carvajal Mosquera</small></p>
+</body></html>

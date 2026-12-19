@@ -1,0 +1,35 @@
+# Firmas electrónicas: nunca versionar
+*.p12
+*.pfx
+# Documentos: nunca versionar
+*.pdf
+*.zip
+# Python / entorno
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+wheelhouse/
+.pytest_cache/
+# Temporales y salidas de verificación
+*.tmp
+*.temp
+*.log
+*~
+.~lock*
+Thumbs.db
+.DS_Store
+verificacion_salida/
+# Sellos institucionales e imágenes: no se publican
+sellos/
+*.png
+*.jpg
+*.jpeg
+# Documentos de oficina
+*.docx
+*.doc
+*.xlsx
+*.csv
+# Instalador generado (contiene los sellos)
+instalador/salida/
+*.exe
